@@ -46,3 +46,25 @@ print(f"the result (8): {result}")
 
 result = course.startswith("AI")         # "AI" bilan boshlanadimi -> True
 print(f"the result (9): {result}")
+
+
+print("===== booleans=====")
+
+# functions > type() input() bool() int() str()
+y = input("Give your value for y: ")
+print("y:", y)
+
+result = y.isnumeric()
+print(f"the input value is numeric: {result}")
+
+print("===== TRUTHY va FALSY qiymatlar =====")
+# TRUTHY vs FALSY value
+# TRUTHY: True 100 -100 "MIT"
+# FALSY: False 0 "" None
+
+# or operatori istalgan qiymatidan biri truthy bolsa true qaytaradi
+test_falsy = "" or False or None or 0 or 100
+print("The test_falsy:", bool(test_falsy))
+
+test_truthy = "MIT"
+print("the test_truthy :", bool(test_truthy))
