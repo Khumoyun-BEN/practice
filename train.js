@@ -19,7 +19,7 @@ MASALAN: findDoublers("hello"); natija true qaytadi.
 */
 
 
-    function findDoublers(soz, son) {
+    function findDoublers(soz) {
         
         if(typeof soz !== "string") {
             return "kiritilgan so'z string type da emas !";
