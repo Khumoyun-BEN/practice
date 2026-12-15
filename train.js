@@ -37,20 +37,17 @@ MASALAN: findDoublers("hello"); natija true qaytadi.
 
             return false;
             
-        } 
-
-        
-        
-        
-        
         }
+        
+        
+     }
               
     
 
     console.log(findDoublers("vo jab"));
     console.log(findDoublers("vo ajabo"));
     console.log(findDoublers("assalom"));
-
+    console.log(findDoublers("hello"));
 
 
 
