@@ -89,7 +89,7 @@ function getReverse(a) {
 }
 
  const a = "Rubob"; 
- const b = 1234 ;         // Ismoil akam sozni shu yerga kiriting
+ const b = 1234 ;         // Ismoil aka sozni shu yerga kiriting
 console.log(getReverse(a));
 console.log(getReverse(b));
 
